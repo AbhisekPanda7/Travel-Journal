@@ -1,0 +1,37 @@
+header{
+    background: linear-gradient(90deg, #f55a5a, #ff7b7b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    height: 55px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+header:hover {
+  background: linear-gradient(90deg, #ff7b7b, #f55a5a);
+  transform: scale(1.02);
+}
+
+header > img {
+    width: 44px;
+    margin-right: 20px;
+    cursor: none;
+    transition: transform 0.3s ease, filter 0.3s ease;
+
+}
+header > img:hover{    
+    transform: rotate(20deg) scale(1.1);
+    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.7));
+}
+header > h1 {
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    letter-spacing: 1px;
+    cursor: default;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+header > h1:hover {
+  color: #ffe8e8;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+}  
